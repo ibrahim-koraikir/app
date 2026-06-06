@@ -226,10 +226,11 @@ fun SettingsScreen(
                         SettingsDivider()
                         
                         // Privacy Policy
+                        // TODO: Replace with production privacy policy URL before Play Store submission
                         SettingItemWithNavigation(
                             label = "Privacy Policy",
                             onClick = {
-                                val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com/privacy"))
+                                val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://entertainmentbrowser.app/privacy"))
                                 context.startActivity(intent)
                             }
                         )
@@ -237,10 +238,11 @@ fun SettingsScreen(
                         SettingsDivider()
                         
                         // Terms of Service
+                        // TODO: Replace with production terms of service URL before Play Store submission
                         SettingItemWithNavigation(
                             label = "Terms of Service",
                             onClick = {
-                                val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com/terms"))
+                                val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://entertainmentbrowser.app/terms"))
                                 context.startActivity(intent)
                             }
                         )
